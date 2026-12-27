@@ -27,7 +27,7 @@
     "native:build": "node --experimental-transform-types scripts/build-native-helper.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "ajv": "8.20.0",
     "tar": "7.5.22",
     "ws": "8.21.3"
